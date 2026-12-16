@@ -31,13 +31,11 @@ jobs:
           echo "$variable" >> $GITHUB_ENV
         done
 
-    # Public CI actions, pinned so a change there reaches this check only when the pin is bumped.
-    # The check needs no stored token.
+    # Public CI actions (default branch). The check needs no stored token.
     - name: Checkout CI actions
       uses: actions/checkout@v4
       with:
         repository: moengage/sdk-ci-actions
-        ref: 4a96b78ffde54f20faffe3133f5a87e5f6717ff5
         path: sdk-ci-actions
         persist-credentials: false
 
@@ -67,13 +65,11 @@ jobs:
           echo "$variable" >> $GITHUB_ENV
         done
 
-    # Public CI actions, pinned so a change there reaches this check only when the pin is bumped.
-    # The check needs no stored token.
+    # Public CI actions (default branch). The check needs no stored token.
     - name: Checkout CI actions
       uses: actions/checkout@v4
       with:
         repository: moengage/sdk-ci-actions
-        ref: 4a96b78ffde54f20faffe3133f5a87e5f6717ff5
         path: sdk-ci-actions
         persist-credentials: false
 
